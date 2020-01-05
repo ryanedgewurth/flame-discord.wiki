@@ -15,10 +15,10 @@ The command starts of with `message.content.startswith` to search for the comman
 ## Getting Arguments
 To get arguments for commands, I split the message into chunks using:
 
-`args = message.content.split(" ")`
+`args = message.content.split(" ")` (each parameter/argument being space separated)
 
 Then I set an array/list item as a variable, for example:
 
 `amount = args[1]`
 
-This means I know what command I am using.
+This means I know what command I am using. Additional arguments are located in further indices of the array.

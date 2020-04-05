@@ -1,5 +1,7 @@
 # Introduction
-Inside the `Config.py` file (`Config.dist.py` on repository, rename to Config.py), there are 3 values that need editing. # Editing this File
+Inside the `Config.py` file (`Config.dist.py` on repository, rename to Config.py), there are 3 values that need editing. 
+
+# Editing this File
 ## Token
 `token='!!!Put your token in here!!!'`
 
